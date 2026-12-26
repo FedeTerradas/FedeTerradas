@@ -4,9 +4,7 @@
 
 <h1 align="center"> Federico Terradas  </h1> 
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=16&pause=1000&color=F7D358&center=true&vCenter=true&width=550&lines=Systems+Analyst;Full+Stack+Developer;From+C%C3%B3rdoba%2C+Argentina" alt="Typing SVG" />
-</a>
+
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=FedeTerradas&color=blueviolet&style=for-the-badge" />
