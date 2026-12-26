@@ -1,10 +1,12 @@
 <div align="center">
 
-<img width="100%" src="https://github.com/user-attachments/assets/415ba71d-044f-41a0-ac6a-41bfd148eed3" alt="fede-terradas-pixel-art" />
+
 
 <h1 align="center"> Federico Terradas  </h1> 
 
-
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Press+Start+2P&size=16&pause=1000&color=F7D358&center=true&vCenter=true&width=550&lines=Systems+Analyst;Full+Stack+Developer;From+C%C3%B3rdoba%2C+Argentina" alt="Typing SVG" />
+</a>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=FedeTerradas&color=blueviolet&style=for-the-badge" />
